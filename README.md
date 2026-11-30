@@ -8,19 +8,66 @@ Unduhan resmi aplikasi **MCS (Manajemen Channel by Sopian)**: kelola banyak chan
 
 | Sistem | File |
 |---|---|
-| Windows 10/11 (installer) | [MCS-2.1.4-Setup.exe](https://github.com/asopians/MCS-Download/releases/download/v2.1.4/MCS-2.1.4-Setup.exe) |
-| macOS 11+ (Apple Silicon M1–M4) | [MCS-2.1.4-mac.zip](https://github.com/asopians/MCS-Download/releases/download/v2.1.4/MCS-2.1.4-mac.zip) |
+| Windows 10/11 (portable, tanpa install) | [MCS-2.1.9-Windows-Portable.exe](https://github.com/asopians/MCS-Download/releases/download/v2.1.9/MCS-2.1.9-Windows-Portable.exe) |
+| macOS 11+ (Apple Silicon M1–M4) | [MCS-2.1.9-mac.zip](https://github.com/asopians/MCS-Download/releases/download/v2.1.9/MCS-2.1.9-mac.zip) |
 
-Semua versi: [halaman Releases](https://github.com/asopians/MCS-Download/releases) · terakhir diperbarui 2 November 2026
+Semua versi: [halaman Releases](https://github.com/asopians/MCS-Download/releases) · terakhir diperbarui 1 Desember 2026
 
 ## Cara pasang
-**Windows:** jalankan `MCS-2.1.4-Setup.exe`. Bila muncul *"Windows protected your PC"*, klik **More info → Run anyway**, lalu ikuti langkah instalasi.
+**Windows:** buat folder khusus (mis. `C:\MCS`), taruh `MCS-2.1.9-Windows-Portable.exe` di dalamnya, lalu klik dua kali. Bila muncul *"Windows protected your PC"*, klik **More info → Run anyway**. Semua data tersimpan di folder `MCS-Data` di samping file .exe.
 
 **macOS:** ekstrak zip, seret **Managemen Channel by Sopian.app** ke folder **Applications**. Saat pertama dibuka: klik kanan aplikasi → **Open** (atau *System Settings → Privacy & Security → Open Anyway*).
 
-**Update:** aplikasi yang sudah terpasang memberi tahu bila ada versi baru (tombol ⬆️ Update di sidebar). Data akun, API, jadwal, pengaturan live & lisensi tetap aman setelah update.
+**Update:** aplikasi memberi tahu bila ada versi baru (tombol ⬆️ Update di sidebar) dan menyediakan tombol unduh. Hentikan live dan tutup aplikasi. Windows: taruh .exe baru di folder yang sama dengan yang lama. macOS: ganti aplikasi di folder Applications. Data akun, API, jadwal, pengaturan live & lisensi tetap dipakai; sebaiknya backup dulu lewat menu Backup & Import.
 
 ## Catatan versi
+
+### 2.1.9 — Lebih ringan & Simpan/Import tab Live lengkap
+
+- Aplikasi jauh lebih ringan: perbaikan nge-lag (CPU 100% terus) di tab Live Streaming, cocok untuk RDP
+- Live Streaming: Simpan / Import data tab kini membawa Data Integrasi, Penonton Serentak & Setelah Live
+- Live Streaming: nama bawaan tab kini Tab 1, Tab 2, dst. (nama buatan sendiri tetap)
+- Live Streaming: API Channel ada di samping nama Live Channel, tombol Tambah Tab ada di baris tab
+- Setelah Live: video tetap masuk playlist yang berurutan otomatis, komentar yang ditolak dicoba ulang
+- Auto Translate: bahasa asli selalu dideteksi, video tanpa bahasa default tidak gagal lagi
+- Dashboard & Analytic: channel monetisasi yang 30 hari terakhir belum ada pendapatan tetap terbaca Monetisasi
+- Windows: semua data dirapikan ke folder MCS-Data di samping .exe. Tutup aplikasi lama, lalu taruh .exe baru di folder yang sama agar data & lisensi tetap terbaca
+
+### 2.1.8 — Setelah Live: playlist & komentar otomatis
+
+- Live Streaming: tab baru "⚡ Setelah Live" — video live otomatis masuk playlist (posisi atas/bawah, batas per tab: ganti video terlama atau berhenti menambah)
+- Live Streaming: komentar otomatis setelah live, dipilih acak dari daftar Anda (tambah satu-satu atau Bulk dipisah baris kosong), tidak kembar antar tab dalam 24 jam
+- Live Streaming: notifikasi Telegram/WA berisi link untuk pin komentar
+- Live Streaming: Stream Key pilihan kini benar-benar dipakai & tersimpan per tab
+- Live Streaming: daftar Rotasi Metadata rata bawah dengan kartu Jadwal Live
+- Metadata: tag bawaan perangkat (Android/iPhone) otomatis disesuaikan dengan Make yang dipilih
+- Scheduler: pilihan "Berisi promosi berbayar" saat upload & edit video
+- Windows kini versi portable (1 file .exe, data lama tetap terbaca). Update: unduh versi baru lewat tombol di aplikasi, lalu ganti file lama
+
+### 2.1.7 — Jadwal Live per hari & pilihan zona waktu
+
+- Jadwal Live bisa diatur per hari (misalnya hanya Senin–Jumat atau Sabtu–Minggu)
+- Jadwal Live ditambah sesuai kebutuhan lewat tombol + Tambah Jadwal (maksimal 5)
+- Zona waktu bisa dipilih: Indonesia (WIB/WITA/WIT) dan negara lain di seluruh dunia
+- Jam di aplikasi lebih besar dan menampilkan hari & tanggal
+- Thumbnail Live bisa diambil dari link Google Drive publik
+- Analytic Channel: filter baru Sepanjang Masa
+- Jadwal Live yang bentrok atau terlalu dekat langsung diberi peringatan
+- AdSense: akun yang belum disetujui Google tetap bisa ditambahkan (tanda kuning)
+- Scheduler: perbaikan Gagal Menyimpan saat edit video & Sync Video untuk video lama
+- Popup tidak lagi terpotong saat jendela kecil
+- Windows: update dari versi lama tidak lagi meninggalkan dua salinan aplikasi
+
+### 2.1.6 — Video dari Google Drive & Live untuk penonton serentak
+
+- Video Live bisa diambil dari link Google Drive publik, diunduh sekali dan dipakai lagi
+- Live untuk Penonton Serentak: live tidak berhenti selama penonton masih ramai dan dilanjutkan ke jadwal berikutnya tanpa live baru
+- Menu baru Clear Cache untuk menghapus file sisa supaya penyimpanan tidak membengkak
+- Windows: aktivasi tidak lagi blank putih, installer ke Program Files, semua ikon tampil berwarna
+
+### 2.1.5 — Pengecekan lisensi lebih aman
+
+- Lisensi kini diverifikasi server dan tidak bisa dipalsukan. Setelah update, aplikasi minta verifikasi online sekali saat pertama dibuka. Live terjadwal juga mencoba ulang otomatis saat YouTube error 503. Pratinjau thumbnail di Scheduler kini langsung menampilkan thumbnail yang baru ditambahkan.
 
 ### 2.1.4 — Pasang update di Windows tidak macet lagi
 
