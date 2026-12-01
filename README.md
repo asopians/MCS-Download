@@ -8,19 +8,27 @@ Unduhan resmi aplikasi **MCS (Manajemen Channel by Sopian)**: kelola banyak chan
 
 | Sistem | File |
 |---|---|
-| Windows 10/11 (portable, tanpa install) | [MCS-2.1.9-Windows-Portable.exe](https://github.com/asopians/MCS-Download/releases/download/v2.1.9/MCS-2.1.9-Windows-Portable.exe) |
-| macOS 11+ (Apple Silicon M1–M4) | [MCS-2.1.9-mac.zip](https://github.com/asopians/MCS-Download/releases/download/v2.1.9/MCS-2.1.9-mac.zip) |
+| Windows 10/11 (portable, tanpa install) | [MCS-2.1.10-Windows-Portable.exe](https://github.com/asopians/MCS-Download/releases/download/v2.1.10/MCS-2.1.10-Windows-Portable.exe) |
+| macOS 11+ (Apple Silicon M1–M4) | [MCS-2.1.10-mac.zip](https://github.com/asopians/MCS-Download/releases/download/v2.1.10/MCS-2.1.10-mac.zip) |
 
 Semua versi: [halaman Releases](https://github.com/asopians/MCS-Download/releases) · terakhir diperbarui 1 Desember 2026
 
 ## Cara pasang
-**Windows:** buat folder khusus (mis. `C:\MCS`), taruh `MCS-2.1.9-Windows-Portable.exe` di dalamnya, lalu klik dua kali. Bila muncul *"Windows protected your PC"*, klik **More info → Run anyway**. Semua data tersimpan di folder `MCS-Data` di samping file .exe.
+**Windows:** buat folder khusus (mis. `C:\MCS`), taruh `MCS-2.1.10-Windows-Portable.exe` di dalamnya, lalu klik dua kali. Bila muncul *"Windows protected your PC"*, klik **More info → Run anyway**. Semua data tersimpan di folder `MCS-Data` di samping file .exe.
 
 **macOS:** ekstrak zip, seret **Managemen Channel by Sopian.app** ke folder **Applications**. Saat pertama dibuka: klik kanan aplikasi → **Open** (atau *System Settings → Privacy & Security → Open Anyway*).
 
 **Update:** aplikasi memberi tahu bila ada versi baru (tombol ⬆️ Update di sidebar) dan menyediakan tombol unduh. Hentikan live dan tutup aplikasi. Windows: taruh .exe baru di folder yang sama dengan yang lama. macOS: ganti aplikasi di folder Applications. Data akun, API, jadwal, pengaturan live & lisensi tetap dipakai; sebaiknya backup dulu lewat menu Backup & Import.
 
 ## Catatan versi
+
+### 2.1.10 — Lisensi lebih stabil & perbaikan untuk RDP
+
+- Lisensi tidak lagi lepas karena gangguan sementara (PC/RDP berat, server lisensi bermasalah, internet putus sebentar)
+- Lisensi: penolakan dipastikan dua kali sebelum aplikasi terkunci, dan alasannya tampil serta tercatat di Log
+- Windows: jendela pilih file yang gagal dibuka di RDP / Windows Server dicoba ulang; bila tetap gagal, lokasi file bisa ditempel manual
+- Windows: banyak tab Live tidak lagi cepat menghabiskan jatah menu Windows (No more menus can be allocated), dan ada peringatan sebelum jatah habis
+- Cara update Windows: tutup aplikasi lama, lalu taruh .exe baru di folder yang sama
 
 ### 2.1.9 — Lebih ringan & Simpan/Import tab Live lengkap
 
