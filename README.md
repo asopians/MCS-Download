@@ -8,19 +8,28 @@ Unduhan resmi aplikasi **MCS (Manajemen Channel by Sopian)**: kelola banyak chan
 
 | Sistem | File |
 |---|---|
-| Windows 10/11 (portable, tanpa install) | [MCS-2.1.10-Windows-Portable.exe](https://github.com/asopians/MCS-Download/releases/download/v2.1.10/MCS-2.1.10-Windows-Portable.exe) |
-| macOS 11+ (Apple Silicon M1–M4) | [MCS-2.1.10-mac.zip](https://github.com/asopians/MCS-Download/releases/download/v2.1.10/MCS-2.1.10-mac.zip) |
+| Windows 10/11 (portable, tanpa install) | [MCS-2.1.11-Windows-Portable.exe](https://github.com/asopians/MCS-Download/releases/download/v2.1.11/MCS-2.1.11-Windows-Portable.exe) |
+| macOS 11+ (Apple Silicon M1–M4) | [MCS-2.1.11-mac.zip](https://github.com/asopians/MCS-Download/releases/download/v2.1.11/MCS-2.1.11-mac.zip) |
 
 Semua versi: [halaman Releases](https://github.com/asopians/MCS-Download/releases) · terakhir diperbarui 1 Desember 2026
 
 ## Cara pasang
-**Windows:** buat folder khusus (mis. `C:\MCS`), taruh `MCS-2.1.10-Windows-Portable.exe` di dalamnya, lalu klik dua kali. Bila muncul *"Windows protected your PC"*, klik **More info → Run anyway**. Semua data tersimpan di folder `MCS-Data` di samping file .exe.
+**Windows:** buat folder khusus (mis. `C:\MCS`), taruh `MCS-2.1.11-Windows-Portable.exe` di dalamnya, lalu klik dua kali. Bila muncul *"Windows protected your PC"*, klik **More info → Run anyway**. Semua data tersimpan di folder `MCS-Data` di samping file .exe.
 
 **macOS:** ekstrak zip, seret **Managemen Channel by Sopian.app** ke folder **Applications**. Saat pertama dibuka: klik kanan aplikasi → **Open** (atau *System Settings → Privacy & Security → Open Anyway*).
 
 **Update:** aplikasi memberi tahu bila ada versi baru (tombol ⬆️ Update di sidebar) dan menyediakan tombol unduh. Hentikan live dan tutup aplikasi. Windows: taruh .exe baru di folder yang sama dengan yang lama. macOS: ganti aplikasi di folder Applications. Data akun, API, jadwal, pengaturan live & lisensi tetap dipakai; sebaiknya backup dulu lewat menu Backup & Import.
 
 ## Catatan versi
+
+### 2.1.11 — Jam & lisensi lebih stabil di RDP
+
+- Lisensi & jadwal: jam aplikasi tetap benar walau zona waktu Windows/RDP berbeda atau server waktu diblokir
+- Aktivasi lisensi: pesan jelas bila jam komputer tidak cocok, tidak lagi "Token lisensi tidak valid"
+- Windows: membuka MCS kedua tidak lagi menghapus file sementara MCS pertama yang sedang berjalan
+- Live Streaming: galat tak terduga saat memulai dicoba lagi tiap 5 menit dengan notifikasi
+- Analytic Channel: periode Per Hari berisi 31 hari terakhir, dan ada keterangan bila YouTube belum mengeluarkan data
+- Cara update Windows: tutup aplikasi lama, lalu taruh .exe baru di folder yang sama
 
 ### 2.1.10 — Lisensi lebih stabil & perbaikan untuk RDP
 
