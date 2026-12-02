@@ -22,13 +22,16 @@ Semua versi: [halaman Releases](https://github.com/asopians/MCS-Download/release
 
 ## Catatan versi
 
-### 2.1.11 — Jam & lisensi lebih stabil di RDP
+### 2.1.11 — Lebih banyak tab Live & lebih stabil di RDP
 
-- Lisensi & jadwal: jam aplikasi tetap benar walau zona waktu Windows/RDP berbeda atau server waktu diblokir
-- Aktivasi lisensi: pesan jelas bila jam komputer tidak cocok, tidak lagi "Token lisensi tidak valid"
-- Windows: membuka MCS kedua tidak lagi menghapus file sementara MCS pertama yang sedang berjalan
+- Banyak tab Live jauh lebih ringan di Windows: tab yang tidak dibuka tidak memakai jatah tampilan Windows
+- Aplikasi tidak lagi crash saat jatah tampilan Windows hampir penuh; peringatan muncul lebih dulu dan tab tetap bisa ditambah
+- Windows otomatis diatur agar bisa menampung lebih banyak tab (berlaku setelah RDP di-restart)
+- Jam & lisensi lebih stabil di RDP: tetap benar walau zona waktu Windows berbeda atau server waktu diblokir
+- Membuka MCS kedua tidak lagi menghapus file sementara MCS pertama yang sedang berjalan
 - Live Streaming: galat tak terduga saat memulai dicoba lagi tiap 5 menit dengan notifikasi
 - Analytic Channel: periode Per Hari berisi 31 hari terakhir, dan ada keterangan bila YouTube belum mengeluarkan data
+- Tampilan keterangan di beberapa menu dirapikan
 - Cara update Windows: tutup aplikasi lama, lalu taruh .exe baru di folder yang sama
 
 ### 2.1.10 — Lisensi lebih stabil & perbaikan untuk RDP
